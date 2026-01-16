@@ -1,0 +1,26 @@
+# Requirements for MSCI281 Supply Chain Sustainability Analysis
+# Python 3.9+ recommended
+
+# Data manipulation and analysis
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualisation
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Excel file handling for report generation
+openpyxl>=3.0.10
+xlsxwriter>=3.0.3
+
+# Type hints support for older Python versions
+typing-extensions>=4.0.0
+
+# Data validation
+pydantic>=1.10.0
+
+# Statistical analysis
+scipy>=1.9.0
+
+# Progress bars for long computations
+tqdm>=4.64.0
